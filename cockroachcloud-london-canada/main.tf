@@ -14,7 +14,7 @@ provider "cockroach" {}
 locals {
   regions = [
     {
-      name       = "ca-central-1"
+      name       = "ca-west-1"
       node_count = var.nodes_per_region
     },
     {

@@ -3,7 +3,7 @@
 This Terraform root module creates a CockroachDB Cloud Advanced cluster on AWS
 in two regions:
 
-- `ca-central-1` - Canada Central
+- `ca-west-1` - Canada West
 - `eu-west-2` - London
 
 The cluster defaults to 3 nodes per region, 4 vCPUs per node, and 15 GiB of
