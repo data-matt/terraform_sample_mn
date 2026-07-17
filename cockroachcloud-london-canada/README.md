@@ -6,7 +6,7 @@ in two regions:
 - `ca-west-1` - Canada West
 - `eu-west-2` - London
 
-The cluster defaults to 3 nodes per region, 4 vCPUs per node, and 15 GiB of
+The cluster defaults to 3 nodes per region, 8 vCPUs per node, and 15 GiB of
 storage per node.
 
 ## Prerequisites

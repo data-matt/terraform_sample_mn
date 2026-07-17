@@ -1,6 +1,6 @@
 cluster_name      = "mn-canada-london"
 nodes_per_region  = 3
-num_virtual_cpus  = 4
+num_virtual_cpus  = 8
 storage_gib       = 15
 delete_protection = true
 

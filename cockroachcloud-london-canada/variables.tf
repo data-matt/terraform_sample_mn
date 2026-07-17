@@ -23,7 +23,7 @@ variable "nodes_per_region" {
 variable "num_virtual_cpus" {
   description = "Number of virtual CPUs per node."
   type        = number
-  default     = 4
+  default     = 8
 
   validation {
     condition     = var.num_virtual_cpus >= 4

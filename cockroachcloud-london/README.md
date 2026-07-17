@@ -5,7 +5,7 @@ in London:
 
 - `eu-west-2` - London
 
-The cluster defaults to 3 nodes, 4 vCPUs per node, and 15 GiB of storage per
+The cluster defaults to 3 nodes, 8 vCPUs per node, and 15 GiB of storage per
 node.
 
 ## Prerequisites
