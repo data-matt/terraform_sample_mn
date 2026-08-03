@@ -1,0 +1,11 @@
+cluster_name             = "mn-london-canada-heterogeneous"
+nodes_per_region         = 3
+uk_num_virtual_cpus      = 8
+canada_num_virtual_cpus  = 4
+storage_gib              = 15
+delete_protection        = true
+
+labels = {
+  environment = "development"
+  managed-by  = "terraform"
+}
