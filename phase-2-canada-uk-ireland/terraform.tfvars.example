@@ -1,0 +1,18 @@
+cluster_name              = "mn-phase-2-canada-uk-ireland"
+uk_region                 = "eu-west-2"
+uk_node_count             = 6
+uk_num_virtual_cpus       = 8
+canada_region             = "ca-west-1"
+canada_node_count         = 3
+canada_num_virtual_cpus   = 8
+ireland_region            = "eu-west-1"
+ireland_node_count        = 3
+ireland_num_virtual_cpus  = 4
+storage_gib               = 512
+delete_protection         = true
+
+labels = {
+  environment = "uat"
+  managed-by  = "terraform"
+  phase       = "phase-2"
+}

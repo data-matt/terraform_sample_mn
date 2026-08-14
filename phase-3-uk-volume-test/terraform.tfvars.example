@@ -1,0 +1,12 @@
+cluster_name             = "mn-phase-3-uk-volume-test"
+uk_region                = "eu-west-2"
+uk_node_count            = 12
+uk_num_virtual_cpus      = 8
+storage_gib              = 2458
+delete_protection        = true
+
+labels = {
+  environment = "uat"
+  managed-by  = "terraform"
+  phase       = "phase-3"
+}

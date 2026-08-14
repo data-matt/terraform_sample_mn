@@ -1,0 +1,12 @@
+cluster_name         = "mn-phase-1-uk"
+uk_region            = "eu-west-2"
+uk_node_count        = 6
+uk_num_virtual_cpus  = 8
+storage_gib          = 512
+delete_protection    = true
+
+labels = {
+  environment = "uat"
+  managed-by  = "terraform"
+  phase       = "phase-1"
+}
